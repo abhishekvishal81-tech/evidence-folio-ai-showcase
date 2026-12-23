@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+  <title id="title">Evidence Folio AI — from evidence to insight</title>
+  <desc id="desc">Conceptual workflow illustration showing document intake, evidence-grounded review, and a structured report for professional verification. This is not a screenshot.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#101d2b"/>
+      <stop offset="1" stop-color="#174046"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#77ddc1"/>
+      <stop offset="1" stop-color="#cbe7a5"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#c5eadb" stroke-width="0.6" opacity=".10"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="560" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="560" rx="28" fill="url(#grid)"/>
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    <g transform="translate(68 52)">
+      <rect width="223" height="34" rx="17" fill="#162f38" stroke="#5f9f91"/>
+      <circle cx="19" cy="17" r="5" fill="#91dfbd"/>
+      <text x="34" y="22" fill="#d5f5e7" font-size="12" font-weight="700" letter-spacing="2">LEGAL TECH PROTOTYPE</text>
+    </g>
+    <text x="68" y="164" fill="#f6faf9" font-size="65" font-weight="700" letter-spacing="-2">Evidence Folio AI</text>
+    <text x="70" y="214" fill="url(#accent)" font-size="30" font-weight="500" letter-spacing=".1">From evidence to insight.</text>
+    <text x="70" y="255" fill="#b5cccb" font-size="18">A document review and drafting workspace with a human-led verification workflow.</text>
+    <g fill="none" stroke="#7dd5bd" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" transform="translate(1040 135)">
+      <circle cx="0" cy="0" r="56" fill="#19434a" stroke="#588d82"/>
+      <path d="M0 -27 V27 M-24 -16 H24 M-12 -16 L-28 12 H4 Z M12 -16 L-4 12 H28 Z M-16 28 H16"/>
+    </g>
+    <!-- Stage cards -->
+    <g transform="translate(68 310)">
+      <rect width="325" height="160" rx="16" fill="#142c37" stroke="#4c817c"/>
+      <circle cx="36" cy="40" r="20" fill="#1f4c50"/>
+      <g stroke="#a1e7cd" stroke-width="2" fill="none" stroke-linejoin="round"><path d="M27 29h13l7 7v16H27z"/><path d="M40 29v7h7M31 41h12M31 46h12"/></g>
+      <text x="66" y="46" fill="#eff9f6" font-size="21" font-weight="650">01 / Capture</text>
+      <text x="24" y="89" fill="#c4dbd6" font-size="16">PDFs, scanned pages, photos</text>
+      <text x="24" y="113" fill="#c4dbd6" font-size="16">and dictated notes.</text>
+      <text x="24" y="141" fill="#87d6be" font-size="12" font-weight="700" letter-spacing="1">DOCUMENT INTAKE</text>
+    </g>
+    <g transform="translate(437 310)" stroke="#74c9af" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-33 80 H-10 M-18 72 l8 8 -8 8"/>
+    </g>
+    <g transform="translate(437 310)">
+      <rect width="325" height="160" rx="16" fill="#142c37" stroke="#4c817c"/>
+      <circle cx="36" cy="40" r="20" fill="#1f4c50"/>
+      <g stroke="#a1e7cd" stroke-width="2" fill="none" stroke-linecap="round"><circle cx="34" cy="37" r="8"/><path d="M40 43l9 9M29 37h10M34 32v10"/></g>
+      <text x="66" y="46" fill="#eff9f6" font-size="21" font-weight="650">02 / Review</text>
+      <text x="24" y="89" fill="#c4dbd6" font-size="16">Extract facts, identify issues,</text>
+      <text x="24" y="113" fill="#c4dbd6" font-size="16">compare source documents.</text>
+      <text x="24" y="141" fill="#87d6be" font-size="12" font-weight="700" letter-spacing="1">EVIDENCE ANALYSIS</text>
+    </g>
+    <g transform="translate(806 310)" stroke="#74c9af" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-33 80 H-10 M-18 72 l8 8 -8 8"/>
+    </g>
+    <g transform="translate(806 310)">
+      <rect width="326" height="160" rx="16" fill="#142c37" stroke="#4c817c"/>
+      <circle cx="36" cy="40" r="20" fill="#1f4c50"/>
+      <g stroke="#a1e7cd" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="26" y="29" width="20" height="24" rx="2"/><path d="M30 41l5 5 8-10"/></g>
+      <text x="66" y="46" fill="#eff9f6" font-size="21" font-weight="650">03 / Verify</text>
+      <text x="24" y="89" fill="#c4dbd6" font-size="16">Prepare a structured report</text>
+      <text x="24" y="113" fill="#c4dbd6" font-size="16">for professional verification.</text>
+      <text x="24" y="141" fill="#87d6be" font-size="12" font-weight="700" letter-spacing="1">HUMAN REVIEW</text>
+    </g>
+    <path d="M68 507H1132" stroke="#48716e" stroke-width="1"/>
+    <text x="70" y="535" fill="#b5cccb" font-size="12" font-weight="600" letter-spacing="1.5">ABHISHEK VISHAL  /  PROJECT PORTFOLIO</text>
+    <text x="1132" y="535" fill="#b5cccb" font-size="12" font-weight="600" text-anchor="end" letter-spacing="1">CONCEPTUAL WORKFLOW • NOT A UI SCREENSHOT</text>
+  </g>
+</svg>
